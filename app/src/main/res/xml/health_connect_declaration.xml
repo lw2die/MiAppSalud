@@ -1,0 +1,5 @@
+<resources>
+    <string-array name="android_health_permissions">
+        <item>androidx.health.permission.Steps.READ</item>
+    </string-array>
+</resources>
